@@ -1,5 +1,5 @@
-Welcome to the E-commerce-site wiki!
-Date/Location: 18-Aug-2020, Slack
+
+Date/Location: 18-Aug-2023, Slack
 
 Information Updates
 
