@@ -1,8 +1,9 @@
 
-Date/Location: 18-Aug-2023, Slack
+**Date/Location:** 18-Aug-2023, Slack
 
-Information Updates
+ # **Information Updates/Reminders**
 
+***
 The next 6-8 weeks, we are going to work on the project.
 
 Decisions:
