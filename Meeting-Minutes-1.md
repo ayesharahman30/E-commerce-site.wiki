@@ -6,12 +6,12 @@
 
 **End Time:** 10.00pm
 
-**### Decisions**
+# ** Decisions**
 
 * Python Programming Language is selected for the project.
 * Express is selected as a FrameWork.
 
-**### Actions**
+# **Actions**
 * Research about at least two coding standards.
 * came up with at least one Documentation Tool (two if possible).
 
