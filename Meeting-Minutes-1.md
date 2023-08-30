@@ -15,6 +15,7 @@
 * Research about at least two coding standards.
 * came up with at least one Documentation Tool (two if possible).
 
-
-
-
+|           Action             | Allocated team member(s) | Deadline |
+|:----------------------------:|:------------------------:|:----------:|
+| Research on Coding Standards |         MT,AR            |          |
+|  Documentation Tool          |         NB,SS            |          |
