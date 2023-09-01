@@ -1,4 +1,4 @@
-# Prepared by,
+Prepared by,
 Ayesha Rahman - 193 1209 042
 Myesha Tabassum - 193 1527 042
 Merajun Nesa Bristy - 173 1331
@@ -7,12 +7,12 @@ North South University
 Software Engineering (CSE - 327)
 
 # Contents
-1 Introduction 1
-1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
-1.2 Intended Audience: . . . . . . . . . . . . . . . . . . . . . . 1
-1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . 2
-1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . 2
-1.5 Risk definition . . . . . . . . . . . . . . . . . . . . . . . . . 3
+## 1 Introduction 1
+## 1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+## 1.2 Intended Audience: . . . . . . . . . . . . . . . . . . . . . . 1
+## 1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+## 1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . 2
+## 1.5 Risk definition . . . . . . . . . . . . . . . . . . . . . . . . . 3
 2 Overall Description 5
 2.1 User Classes and Characteristics . . . . . . . . . . . . . . 5
 2.2 Risk definition . . . . . . . . . . . . . . . . . . . . . . . . . 7
