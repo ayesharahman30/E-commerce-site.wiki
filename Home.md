@@ -1,1 +1,1 @@
-Welcome to the E-commerce-site wiki!
+Welcome to the online shopping mall application wiki!
