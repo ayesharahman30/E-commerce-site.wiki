@@ -6,26 +6,9 @@ Md. Shadman Sakib - 191 1357 642
 North South University
 Software Engineering (CSE - 327)
 
-# Contents
-## 1 Introduction 1
-## 1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
-## 1.2 Intended Audience: . . . . . . . . . . . . . . . . . . . . . . 1
-## 1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . 2
-## 1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . 2
-## 1.5 Risk definition . . . . . . . . . . . . . . . . . . . . . . . . . 3
-2 Overall Description 5
-2.1 User Classes and Characteristics . . . . . . . . . . . . . . 5
-2.2 Risk definition . . . . . . . . . . . . . . . . . . . . . . . . . 7
-2.3 Operating Environment . . . . . . . . . . . . . . . . . . . . 7
-2.4 Constraints . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
-2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
-3 Requirements 9
-3.1 Functional Requirements . . . . . . . . . . . . . . . . . . . 9
-3.2 Non Functional Requirements . . . . . . . . . . . . . . . . 12
-Appendices 13
-i
-# Chapter 1
-Introduction
+
+## Chapter 1
+# Introduction
 In the fast-paced digital age, the way we shop has undergone a significant
 transformation. E-commerce has become an integral part of our lives, offering
 convenience, variety, and accessibility like never before. As the demand for
@@ -36,7 +19,7 @@ We proudly present the project proposal for our own online shopping application
 experience, advanced features, and a robust architecture, we aim to reshape
 the landscape of online retail, setting new benchmarks for both customers
 and businesses alike.
-1.1 Purpose
+# 1.1 Purpose
 The online e-commerce website’s goal is to provide a reliable and user-friendly
 platform that enables people and companies to engage in online buying and
 selling operations. The website seeks to provide a virtual marketplace where
@@ -44,7 +27,7 @@ customers can browse a variety of goods, decide which ones to buy, and
 easily complete safe transactions. The website aims to close the gap between
 customers and sellers and improve how business is done in the digital era by
 encouraging an easy and accessible online purchasing experience.
-1.2 Intended Audience:
+# 1.2 Intended Audience:
 The document describes the scope, functionality and features of an online
 shopping system which has a large audience. This project’s target audience
 1
@@ -56,7 +39,7 @@ the funds to hire a high-end deployment service.
 • Development Team
 • Quality Assurance (QA) Team
 • Customers
-1.3 Intended Use
+# 1.3 Intended Use
 • Buyers: The online store offers convenient, varied shopping experiences to customers. They get access to a large selection of things,
 investigate in-depth product information, conduct safe transactions,
 and conveniently track orders. The intuitive design makes it possible
@@ -68,7 +51,7 @@ increase their online reach. This facilitates efficient customer engagement, pr
 administrators. They control listings, manage accounts, keep an eye
 on transactions, and enforce compliance. For a seamless and safe ecommerce operation, backend solutions offer content filtering, dispute
 settlement, and report production.
-1.4 Product Scope
+# 1.4 Product Scope
 Basically, this web-based application is for consumers to directly buy goods
 or services from a seller over the Internet using a web browser. The intention
 the application is to provide a convenient and efficient way for customers to
@@ -92,7 +75,7 @@ purchase.
 • Order Tracking: Users can usually track their orders and view order
 status, shipping updates, and delivery times.
 • Order History:Users can view their order history.
-1.5 Risk definition
+# 1.5 Risk definition
 While our web application promises a revolutionary online shopping experience, it’s essential to acknowledge and address potential risks that could arise
 during the project’s development and implementation. Identifying and mitigating these risks is crucial to ensuring the success and sustainability of the
 platform. Below, we outline key potential risks and our proposed strategies
@@ -132,14 +115,14 @@ mitigation strategies, we aim to proactively manage challenges and ensure the s
 web application. Our commitment to risk assessment and mitigation
 underscores our dedication to delivering a secure, user-friendly, and innovative online shopping platform that exceeds customer expectations.
 4
-Chapter 2
-Overall Description
+## Chapter 2
+# Overall Description
 We are going to create a web-based application that will offer a secure and
 convenient platform for individuals and businesses to conduct online buying
 and selling operations. The website aims to offer users a virtual marketplace
 where they can explore a selection of products, choose which ones to purchase,
 and conveniently conduct secure transactions.
-2.1 User Classes and Characteristics
+# 2.1 User Classes and Characteristics
 Shoppers/Customer Users:
 Characteristics:
 • Goals: Browse products, make purchases, track orders, manage account settings.
@@ -174,7 +157,7 @@ tools.
 • Needs: Access to customer data, order details, and troubleshooting
 resources.
 6
-2.2 Risk definition
+# 2.2 Risk definition
 Users of the online store have certain requirements catered to their functions.
 Customers are looking for an easily accessible platform with a large selection
 of items and comprehensive information so they can make educated judgments. They need smooth order tracking, safe transactions, and an efficient
@@ -184,16 +167,16 @@ value information on sales performance as well. To guarantee a secure and
 reliable environment, administrators need effective user management, content supervision, and transaction monitoring, in addition to reporting and
 security measures. Together, meeting these user demands improves the whole
 e-commerce experience and promotes fruitful interactions and transactions.
-2.3 Operating Environment
+# 2.3 Operating Environment
 • Operating system:Any kind of OS which supports browsing.
 • Database:MongoDB.
 • Platform: express js,next js.
-2.4 Constraints
+# 2.4 Constraints
 • We have to develop the application in Javascript language.
 • The developed system must work in the client’s operating environment,
 which is Windows.
 • We have to finish the project within 2 months.
-2.5 Assumptions
+# 2.5 Assumptions
 • Customer Shopping Behavior Assumption: It is assumed that
 while price is an influential factor in customer purchasing decisions, it is
 not the sole determinant. Customers consider a combination of factors,
@@ -235,9 +218,9 @@ sellers, and the overall platform functionality. Feedback is anticipated
 to be both positive and constructive, offering insights that can guide
 improvements and enhancements.
 8
-Chapter 3
-Requirements
-3.1 Functional Requirements
+## Chapter 3
+# Requirements
+# 3.1 Functional Requirements
 1. Product Category: As a Customer, I want to confirm the product
 category I’m browsing on the website so that I can easily find the products
 I’m interested in purchasing.
@@ -351,7 +334,7 @@ Confirmation
 • I expect to have a seamless feature to refund a product that has issues.
 • I expect to be refunded the amount I paid for the product without
 much hassle.
-3.2 Non Functional Requirements
+# 3.2 Non Functional Requirements
 1. Performance Requirements: As long as the product database is small,
 the system performs excellently. However, once the product catalog is sufficiently large, a new approach—such as hashing for database values—should
 be employed to evaluate the data from the database.
@@ -373,9 +356,9 @@ changes.
 user-friendly for all users of the database.
 5. Error Handling: The operating system must handle expected or unexpected errors in ways that prevent loss of information and minimize downtime.
 13
-Appendices
-Appendix A
-Glossary
+# Appendices
+## Appendix A
+## Glossary
 • SRS: A software requirements specification (SRS) is a description of
 a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it
 may include a set of use cases that describe user interactions that the
