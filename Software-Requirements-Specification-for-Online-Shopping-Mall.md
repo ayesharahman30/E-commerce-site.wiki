@@ -30,51 +30,49 @@ encouraging an easy and accessible online purchasing experience.
 # 1.2 Intended Audience:
 The document describes the scope, functionality and features of an online
 shopping system which has a large audience. This project’s target audience
-1
 consists of people who require a quick solution for their company but lack
 the funds to hire a high-end deployment service.
-• Business Owners
-• Marketing Team
-• Administrators
-• Development Team
-• Quality Assurance (QA) Team
-• Customers
+1. Business Owners
+1. Marketing Team
+1. Administrators
+1. Development Team
+1. Quality Assurance (QA) Team
+1. Customers
 # 1.3 Intended Use
-• Buyers: The online store offers convenient, varied shopping experiences to customers. They get access to a large selection of things,
+1.Buyers: The online store offers convenient, varied shopping experiences to customers. They get access to a large selection of things,
 investigate in-depth product information, conduct safe transactions,
 and conveniently track orders. The intuitive design makes it possible
 to navigate with ease and make educated selections regardless of one’s
 level of technological skill.
-• Sellers: By setting up shops with tools for selling items, managing inventory, processing orders, and interacting with consumers, sellers may
+2.Sellers: By setting up shops with tools for selling items, managing inventory, processing orders, and interacting with consumers, sellers may
 increase their online reach. This facilitates efficient customer engagement, product display, and online company administration.
-• Administrators: Platform security and integrity are maintained by
+3.Administrators: Platform security and integrity are maintained by
 administrators. They control listings, manage accounts, keep an eye
 on transactions, and enforce compliance. For a seamless and safe ecommerce operation, backend solutions offer content filtering, dispute
-settlement, and report production.
+* settlement, and report production.
 # 1.4 Product Scope
 Basically, this web-based application is for consumers to directly buy goods
 or services from a seller over the Internet using a web browser. The intention
 the application is to provide a convenient and efficient way for customers to
 shop for a wide range of products without having to visit physical stores.
 Here are some key benefits of the application:
-• Search and Filters: Users can search for specific products using keywords and apply filters to narrow down options based on preferences
+1. Search and Filters: Users can search for specific products using keywords and apply filters to narrow down options based on preferences
 such as price range.
-2
-• Product Categories:Users can view a wide range of products from
+2. Product Categories:Users can view a wide range of products from
 various categories, allowing them to easily compare different types of
 products, read details, and find the best fit for their needs.
-• Customer Support:Users can get the services to assist with inquiries
+3. Customer Support:Users can get the services to assist with inquiries
 and issue resolution.
-• Seller Dashboard: Users who are sellers can manage their inventory,
+4. Seller Dashboard: Users who are sellers can manage their inventory,
 track orders, and monitor their customer queries.
-• Secure Payment Options: Users can get various payment methods, including cash on delivery and online payment method such as
+5. Secure Payment Options: Users can get various payment methods, including cash on delivery and online payment method such as
 bkash,nogod and credit/debit cards.
-• Shopping Cart:Users can add products to their shopping cart for
+6. Shopping Cart:Users can add products to their shopping cart for
 purchase.
-• Return and Refund Policy:users can return products within a specified period if they are not satisfied with their purchase.
-• Order Tracking: Users can usually track their orders and view order
+7. Return and Refund Policy:users can return products within a specified period if they are not satisfied with their purchase.
+8. Order Tracking: Users can usually track their orders and view order
 status, shipping updates, and delivery times.
-• Order History:Users can view their order history.
+9. Order History:Users can view their order history.
 # 1.5 Risk definition
 While our web application promises a revolutionary online shopping experience, it’s essential to acknowledge and address potential risks that could arise
 during the project’s development and implementation. Identifying and mitigating these risks is crucial to ensuring the success and sustainability of the
@@ -168,14 +166,14 @@ reliable environment, administrators need effective user management, content su
 security measures. Together, meeting these user demands improves the whole
 e-commerce experience and promotes fruitful interactions and transactions.
 # 2.3 Operating Environment
-• Operating system:Any kind of OS which supports browsing.
-• Database:MongoDB.
-• Platform: express js,next js.
+1. Operating system:Any kind of OS which supports browsing.
+2. Database:MongoDB.
+3. Platform: express js,next js.
 # 2.4 Constraints
-• We have to develop the application in Javascript language.
-• The developed system must work in the client’s operating environment,
+1. We have to develop the application in Javascript language.
+2. The developed system must work in the client’s operating environment,
 which is Windows.
-• We have to finish the project within 2 months.
+3. We have to finish the project within 2 months.
 # 2.5 Assumptions
 • Customer Shopping Behavior Assumption: It is assumed that
 while price is an influential factor in customer purchasing decisions, it is
@@ -245,67 +243,69 @@ individual prices, and total price for each item.
 9
 • Users should have the option to update the quantity of each item,
 remove items from the cart, or continue shopping.
-3. Search and Filters: As a frequent online shopper, I want to easily
+## 3. Search and Filters: 
+As a frequent online shopper, I want to easily
 find the products I’m interested in and refine my search results according to
 my preferences, so that I can quickly locate the items I want to purchase
 without unnecessary browsing.
-Confirmation
-• User on the online shop’s homepage starts typing in the search bar, he
-should see relevant product suggestions that dynamically update as the
-user types. Users can either press "Enter" to view all search results or
-select a specific suggestion from the dropdown.
-• User has entered a search query and pressed "Enter" or selected a
-suggestion, When the user lands on the search results page, The user
-should see a list of products that match the search query. The product
-names, images, prices, and brief descriptions should be displayed.
-• User is on the search results page, When the user scrolls down or navigates to the left sidebar, the user should see a set of filtering options
-that allow the user to narrow down the search results. These options
-may include categories, price ranges, and availability.
-• User clicks on the filtering option and applies the filters by clicking a
-"Apply Filters" button, the search results should instantly update to
-display only the products that match the selected criteria. And user
-should be able to clear the filters easily to broaden the search.
-• User on the search results page with or without filters applied, he looks
-at the top of the page, the user should see a drop-down menu that
-allows him to sort the results by relevance, price (low to high), price
-(high to low). Upon selecting a sorting option, the search results should
-reorganize accordingly.
-• User has performed a search and applied filters, When the user wants
-to start a new search or see unfiltered results, Then there should be a
-clear option to reset the search bar and remove all applied filters. The
-page should return to the initial state, displaying all available products.
-• User to interact with the search and filtering features, When the user
-encounters any issues or errors, Then he should receive clear error messages or prompts that guide him on how to correct the situation.
-10
-• User has applied filters and navigated to view a specific product, When
-he returns to the search results page, the previously applied filters
-should still be active, And he should have an option to easily clear
-them if desired.
-4. Payment: As an online shopper, I want to have a secure, convenient, and efficient way to pay for my selected products, so that I can
+## Confirmation
+1. User on the online shop’s homepage starts typing in the search bar, he
+ should see relevant product suggestions that dynamically update as the
+ user types. Users can either press "Enter" to view all search results or
+ select a specific suggestion from the dropdown.
+2. User has entered a search query and pressed "Enter" or selected a
+ suggestion, When the user lands on the search results page, The user
+ should see a list of products that match the search query. The product
+ names, images, prices, and brief descriptions should be displayed.
+3. User is on the search results page, When the user scrolls down or navigates to the left sidebar, the user should see a set of filtering options
+ that allow the user to narrow down the search results. These options
+ may include categories, price ranges, and availability.
+4. User clicks on the filtering option and applies the filters by clicking a
+ "Apply Filters" button, the search results should instantly update to
+  display only the products that match the selected criteria. And user
+  should be able to clear the filters easily to broaden the search.
+5. User on the search results page with or without filters applied, he looks
+  at the top of the page, the user should see a drop-down menu that
+  allows him to sort the results by relevance, price (low to high), price
+  (high to low). Upon selecting a sorting option, the search results should
+  reorganize accordingly.
+6. User has performed a search and applied filters, When the user wants
+  to start a new search or see unfiltered results, Then there should be a
+  clear option to reset the search bar and remove all applied filters. The
+  page should return to the initial state, displaying all available products.
+7. User to interact with the search and filtering features, When the user
+  encounters any issues or errors, Then he should receive clear error messages or prompts that guide him on how to correct the situation.
+8. User has applied filters and navigated to view a specific product, When
+  he returns to the search results page, the previously applied filters
+  should still be active, And he should have an option to easily clear
+  them if desired.
+## 4. Payment:
+ As an online shopper, I want to have a secure, convenient, and efficient way to pay for my selected products, so that I can
 complete my purchase without any hassles or concerns about my financial
 information.
-Confirmation
-User must log into their account and have to actively browse the website.
-• User have added the desired products to my shopping cart, When user
-click on the "Checkout" button, Then he should be taken to the payment page to initiate the payment process . And he should see a summary of the items in “my cart”, along with the total order amount.
-User was presented with payment options, Then he should see a variety
-of payment methods, including online payments and cash on delivery.
-And the available options should be clearly labeled and accompanied
-by appropriate logos.
-• User have selected a payment method,When he click on the corresponding payment option,then he should be prompted to enter the required
-payment details.
-• User have entered payment details correctly When he click on the
-"Confirm Payment" button,Then he should receive immediate feedback confirming that his payment has been successfully processed.
-• User has entered incorrect payment details or there is an issue with
-the payment process,When he attempt to confirm the payment,Then
-he should receive a clear error message indicating the problem and
-providing guidance on how to resolve it.And he should have the option
-to retry the payment or use an alternative payment method.
-• User has successfully completed the payment process,When he return
-to the online shop,Then his order should be marked as paid, and he
-should receive an email confirmation containing the payment details
-and order summary.
-5. Customer Service:
+## Confirmation
+1. User must log into their account and have to actively browse the website.
+2. User have added the desired products to my shopping cart, When user
+  click on the "Checkout" button, Then he should be taken to the payment page to initiate the payment process . And he should see a summary of the 
+  items in “my cart”, along with the total order amount.
+3. User was presented with payment options, Then he should see a variety
+  of payment methods, including online payments and cash on delivery.
+  And the available options should be clearly labeled and accompanied
+  by appropriate logos.
+4. User have selected a payment method,When he click on the corresponding payment option,then he should be prompted to enter the required
+  payment details.
+5. User have entered payment details correctly When he click on the
+  "Confirm Payment" button,Then he should receive immediate feedback confirming that his payment has been successfully processed.
+6. User has entered incorrect payment details or there is an issue with
+  the payment process,When he attempt to confirm the payment,Then
+  he should receive a clear error message indicating the problem and
+  providing guidance on how to resolve it.And he should have the option
+  to retry the payment or use an alternative payment method.
+7. User has successfully completed the payment process,When he return
+  to the online shop,Then his order should be marked as paid, and he
+  should receive an email confirmation containing the payment details
+  and order summary.
+## 5. Customer Service:
 I want to be able to quickly access customer care choicesas a user of the
 online e-commerce platform so I can receive help when I run into problems
 11
@@ -359,11 +359,11 @@ user-friendly for all users of the database.
 # Appendices
 ## Appendix A
 ## Glossary
-• SRS: A software requirements specification (SRS) is a description of
+1. SRS: A software requirements specification (SRS) is a description of
 a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it
 may include a set of use cases that describe user interactions that the
 software must provide to the user for perfect interaction.
-• Online Payment Method:Online payment methods refer to the various ways individuals and businesses can make electronic transactions
+2. Online Payment Method:Online payment methods refer to the various ways individuals and businesses can make electronic transactions
 to pay for goods and services over the internet. These methods have
 become increasingly popular due to their convenience and efficiency.
 14
