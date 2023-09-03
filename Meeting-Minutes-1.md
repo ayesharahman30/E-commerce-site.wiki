@@ -8,7 +8,7 @@
 
 # Decisions
 
-* Python Programming Language is selected for the project.
+* React Programming Language is selected for the project.
 * Express is selected as a FrameWork.
 
 # Actions
