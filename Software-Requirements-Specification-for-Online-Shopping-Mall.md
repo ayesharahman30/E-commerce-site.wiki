@@ -160,48 +160,21 @@ e-commerce experience and promotes fruitful interactions and transactions.
 2. The developed system must work in the client’s operating environment,
 which is Windows.
 3. We have to finish the project within 2 months.
+
 # 2.5 Assumptions
-• Customer Shopping Behavior Assumption: It is assumed that
-while price is an influential factor in customer purchasing decisions, it is
-not the sole determinant. Customers consider a combination of factors,
-including product quality, brand reputation, customer reviews, and the
-overall shopping experience, when making purchasing decisions on the
-platform. While competitive pricing is important, it is understood that
-customers also value convenience, product selection, and personalized
-recommendations.
-7
-• Seller Credibility Assumption: It is assumed that the sellers and
-vendors participating in the platform will meet predefined credibility criteria to ensure the quality and authenticity of products offered.
-These criteria encompass factors such as product quality, business legitimacy, adherence to ethical standards, and compliance with applicable
-regulations. Sellers will be subject to a thorough vetting process before
-being onboarded onto the platform.
-• They Know What They Want Assumption: It is assumed that
-customers visiting the platform have a clear understanding of their
-preferences and requirements when shopping. Customers are expected
-to have a certain level of product knowledge and an idea of the specific
-features or attributes they are seeking in the products they wish to
-purchase. They are likely to use search and filtering tools to narrow
-down their choices efficiently. This assumption is based on the belief
-that providing customers with robust search and navigation tools will
-enhance their shopping experience.
-• They Are Rational Assumption: It is assumed that customers
-interacting with the platform will make rational and informed decisions
-based on their individual preferences, needs, and available information.
-Customers are expected to consider factors such as product features,
-reviews, pricing, and their own requirements before making purchasing
-choices.
-• They Will Find You Assumption: It is assumed that customers
-will find the platform through a variety of channels, such as search engine optimization (SEO), social media marketing, and word-of-mouth.
-While there is no guarantee that all customers will find the platform, it
-is believed that by taking steps to improve visibility and accessibility,
-the platform can reach a wider audience.
-• They Will Give You Feedback Assumption: It is assumed that
-customers using the platform will actively engage in providing feedback about their shopping experiences. Customers are expected to
-utilize review and rating features to share their opinions on products,
-sellers, and the overall platform functionality. Feedback is anticipated
-to be both positive and constructive, offering insights that can guide
-improvements and enhancements.
-8
+
+• Customer Shopping Behavior Assumption: It is assumed that while price is an influential factor in customer purchasing decisions, it is not the sole determinant. Customers consider a combination of factors, including product quality, brand reputation, customer reviews, and the overall shopping experience, when making purchasing decisions on the platform. While competitive pricing is important, it is understood that customers also value convenience, product selection, and personalized recommendations.
+
+• Seller Credibility Assumption: It is assumed that the sellers and vendors participating in the platform will meet predefined credibility criteria to ensure the quality and authenticity of products offered. These criteria encompass factors such as product quality, business legitimacy, adherence to ethical standards, and compliance with applicable regulations. Sellers will be subject to a thorough vetting process before being onboarded onto the platform.
+
+• They Know What They Want Assumption: It is assumed that customers visiting the platform have a clear understanding of their preferences and requirements when shopping. Customers are expected to have a certain level of product knowledge and an idea of the specific features or attributes they are seeking in the products they wish to purchase. They are likely to use search and filtering tools to narrow down their choices efficiently. This assumption is based on the belief that providing customers with robust search and navigation tools will enhance their shopping experience.
+
+• They Are Rational Assumption: It is assumed that customers interacting with the platform will make rational and informed decisions based on their individual preferences, needs, and available information. Customers are expected to consider factors such as product features, reviews, pricing, and their own requirements before making purchasing choices.
+
+• They Will Find You Assumption: It is assumed that customers will find the platform through a variety of channels, such as search engine optimization (SEO), social media marketing, and word-of-mouth. While there is no guarantee that all customers will find the platform, it is believed that by taking steps to improve visibility and accessibility, the platform can reach a wider audience.
+
+• They Will Give You Feedback Assumption: It is assumed that customers using the platform will actively engage in providing feedback about their shopping experiences. Customers are expected to utilize review and rating features to share their opinions on products, sellers, and the overall platform functionality. Feedback is anticipated to be both positive and constructive, offering insights that can guide improvements and enhancements.
+
 ## Chapter 3
 # Requirements
 # 3.1 Functional Requirements
