@@ -284,7 +284,8 @@ the order number, and we’ll swiftly get the data you want.
 
 ### 7. Seller Accounts:
 
-## Conversation: As a seller, I would like an account where I can track my listing and have easy product posting options.
+## Conversation: 
+As a seller, I would like an account where I can track my listing and have easy product posting options.
 
 ## Confirmation:
 
