@@ -281,18 +281,22 @@ Confirmation
 can easily manage your order history and personal data.
 • We’re available to help you track down your order. Please let us know
 the order number, and we’ll swiftly get the data you want.
-**7. Seller Accounts: **Conversation: As a seller, I would like an account
+
+**### ### 7. Seller Accounts:**
+
+Conversation: As a seller, I would like an account
 where I can track my listing and have easy product posting options.
 Confirmation
 • I expect to see current product quantities.
 • I expect easy listing capabilities on the website.
-**8. Refund & Return Conversation:** As a buyer, I would like to see an
-option to return a product if my standards are not met or if the product is
-faulty.
+
+**### 8. Refund & Return Conversation:** 
+As a buyer, I would like to see an option to return a product if my standards are not met or if the product isfaulty.
+
 Confirmation
 • I expect to have a seamless feature to refund a product that has issues.
-• I expect to be refunded the amount I paid for the product without
-much hassle.
+• I expect to be refunded the amount I paid for the product without much hassle.
+
 # 3.2 Non Functional Requirements
 1. Performance Requirements: As long as the product database is small,
 the system performs excellently. However, once the product catalog is sufficiently large, a new approach—such as hashing for database values—should
