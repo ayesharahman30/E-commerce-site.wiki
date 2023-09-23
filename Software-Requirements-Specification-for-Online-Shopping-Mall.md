@@ -284,18 +284,20 @@ the order number, and we’ll swiftly get the data you want.
 
 ### 7. Seller Accounts:
 
-##Conversation: As a seller, I would like an account where I can track my listing and have easy product posting options.
+## Conversation: As a seller, I would like an account where I can track my listing and have easy product posting options.
 
-##Confirmation:
+## Confirmation:
+
 • I expect to see current product quantities.
 • I expect easy listing capabilities on the website.
 
 ### 8. Refund & Return 
 
-##Conversation:
+## Conversation:
 As a buyer, I would like to see an option to return a product if my standards are not met or if the product isfaulty.
 
 ## Confirmation:
+
 • I expect to have a seamless feature to refund a product that has issues.
 • I expect to be refunded the amount I paid for the product without much hassle.
 
