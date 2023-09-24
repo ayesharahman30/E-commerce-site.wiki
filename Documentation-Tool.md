@@ -1,6 +1,6 @@
 1. SimpleMDE
 
-A drop-in JavaScript text area replacement for writing beautiful and understandable Markdown. The WYSIWYG-esque editor allows users who may be less experienced with Markdown to use familiar toolbar buttons and shortcuts. In addition, the syntax is rendered while editing to clearly show the expected result. Headings are larger, emphasized words are italicized, links are underlined, etc. SimpleMDE is one of the first editors to feature both built-in autosaving and spell checking.
+A drop-in JavaScript text area replacement for writing beautiful and understandable Markdown. The WYSIWYG-esque editor allows users with more experience with Markdown to use familiar toolbar buttons and shortcuts. In addition, the syntax is rendered while editing to show the expected result clearly. Headings are larger, emphasized words are italicized, links are underlined, etc. SimpleMDE is one of the first editors to feature built-in autosaving and spell-checking.
 
 
 ![Screenshot (10)](https://github.com/ayesha-30/E-commerce-site/assets/142610490/846db37b-c2e4-42f6-9bc3-e6ff7f246097)
@@ -12,3 +12,8 @@ A drop-in JavaScript text area replacement for writing beautiful and understanda
 Usage and help link:
 
 https://www.npmjs.com/package/simplemde
+
+
+2. XML documentation tool
+XML documents are strictly text files. In data transport, "XML document" refers to a file or data stream containing any form of structured data. Examples include e-commerce transactions, server APIs, mathematical equations, customer information, and inventory status. so we use this tool for our e-commerce site project. It will help for data store in a sharable manner and exchange between computer system such as website ,database and third party .
+
