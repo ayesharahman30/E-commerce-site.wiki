@@ -17,3 +17,5 @@ https://www.npmjs.com/package/simplemde
 2. XML documentation tool
 XML documents are strictly text files. In data transport, "XML document" refers to a file or data stream containing any form of structured data. Examples include e-commerce transactions, server APIs, mathematical equations, customer information, and inventory status. so we use this tool for our e-commerce site project. It will help for data store in a sharable manner and exchange between computer system such as website ,database and third party .
 
+![xsdEditorBig](https://github.com/ayesha-30/E-commerce-site/assets/86681056/643db3b3-43a9-4596-8437-16a48cb94f01)
+
