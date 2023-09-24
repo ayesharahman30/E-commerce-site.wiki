@@ -11,23 +11,21 @@ Software Engineering (CSE - 327)
 
 ## Chapter 1
 # Introduction
-In the fast-paced digital age, the way we shop has undergone a significant transformation. E-commerce has become an integral part of our lives, offering convenience, variety, and accessibility like never before. As the demand for seamless online shopping experiences continues to rise, there arises a need for an innovative and user-centric platform that not only caters to these demands but also sets new standards in the realm of virtual retail.
+How we shop has undergone a significant transformation in the fast-paced digital age. E-commerce has become integral to our lives, offering convenience, variety, and accessibility like never before. As the demand for seamless online shopping experiences continues to rise, there arises a need for an innovative and user-centric platform that not only caters to these demands but also sets new standards in virtual retail.
 
-We proudly present the project proposal for our own online shopping application, a cutting-edge online shopping platform designed to provide customers with an unparalleled shopping experience. With a keen focus on user experience, advanced features, and a robust architecture, we aim to reshape the landscape of online retail, setting new benchmarks for both customers and businesses alike.
+We proudly present the project proposal for our online shopping application, a cutting-edge online shopping platform designed to provide customers with an unparalleled shopping experience. With a keen focus on user experience, advanced features, and robust architecture, we aim to reshape the landscape of online retail, setting new benchmarks for both customers and businesses alike.
 
 # 1.1 Purpose
-The online e-commerce website’s goal is to provide a reliable and user-friendly
-platform that enables people and companies to engage in online buying and
+The online e-commerce website's goal is to provide a reliable and user-friendly
+a platform that enables people and companies to engage in online buying and
 selling operations. The website seeks to provide a virtual marketplace where
-customers can browse a variety of goods, decide which ones to buy, and
-easily complete safe transactions. The website aims to close the gap between
-customers and sellers and improve how business is done in the digital era by
+customers can browse various goods, decide which ones to buy, and
+quickly complete safe transactions. The website aims to close the gap between
+customers and sellers and improve business in the digital era by
 encouraging an easy and accessible online purchasing experience.
 # 1.2 Intended Audience:
-The document describes the scope, functionality and features of an online
-shopping system which has a large audience. This project’s target audience
-consists of people who require a quick solution for their company but lack
-the funds to hire a high-end deployment service.
+The document describes an online shopping system's scope, functionality, and features with a large audience. This project's target audience
+It consists of people who require a quick solution for their company but need more funds to hire a high-end deployment service.
 1. Business Owners
 1. Marketing Team
 1. Administrators
@@ -35,161 +33,142 @@ the funds to hire a high-end deployment service.
 1. Quality Assurance (QA) Team
 1. Customers
 # 1.3 Intended Use
-1.Buyers: The online store offers convenient, varied shopping experiences to customers. They get access to a large selection of things,
-investigate in-depth product information, conduct safe transactions,
-and conveniently track orders. The intuitive design makes it possible
-to navigate with ease and make educated selections regardless of one’s
-level of technological skill.
-2.Sellers: By setting up shops with tools for selling items, managing inventory, processing orders, and interacting with consumers, sellers may
-increase their online reach. This facilitates efficient customer engagement, product display, and online company administration.
-3.Administrators: Platform security and integrity are maintained by
-administrators. They control listings, manage accounts, keep an eye
-on transactions, and enforce compliance. For a seamless and safe ecommerce operation, backend solutions offer content filtering, dispute
-* settlement, and report production.
-# 1.4 Product Scope
-Basically, this web-based application is for consumers to directly buy goods
-or services from a seller over the Internet using a web browser. The intention
-the application is to provide a convenient and efficient way for customers to
-shop for a wide range of products without having to visit physical stores.
+1. Buyers: The online store offers customers convenient, varied shopping experiences. They get access to a large selection of things,
+investigate in-depth product information, conduct safe transactions, and conveniently track orders. The intuitive design makes it easy to navigate cited choices regardless of technological skill level.
+2. Sellers: By setting up shops with tools for selling items, managing inventory, processing orders, and interacting with consumers, sellers may
+increase their online reach. This facilitates efficient customer engagement, product display, and online company administration.
+3. Administrators: Platform security and integrity are maintained by administrators. They control listings, manage accounts, monitor transactions, and enforce compliance. For a seamless and safe e-commerce operation, backend solutions offer content filtering, dispute settlement, and report production.
+# 1.4 Product Scope :
+This web-based application allows consumers to directly buy goods or services from a seller over the Internet using a web browser. The application intends to provide a convenient and efficient way for customers to shop for a wide range of products without visiting physical stores.
 Here are some key benefits of the application:
-1. Search and Filters: Users can search for specific products using keywords and apply filters to narrow down options based on preferences
+1. Search and Filters: Users can search for specific products using keywords and apply filters to narrow down options based on preferences
 such as price range.
-2. Product Categories:Users can view a wide range of products from
-various categories, allowing them to easily compare different types of
-products, read details, and find the best fit for their needs.
-3. Customer Support:Users can get the services to assist with inquiries
-and issue resolution.
+2. Product Categories: Users can view a wide range of products from various categories, allowing them to compare different types of easily
+products read details, and find the best fit for their needs.
+3. Customer Support: Users can get the services to assist with inquiries and issue resolution.
 4. Seller Dashboard: Users who are sellers can manage their inventory,
 track orders, and monitor their customer queries.
-5. Secure Payment Options: Users can get various payment methods, including cash on delivery and online payment method such as
-bkash,nogod and credit/debit cards.
-6. Shopping Cart:Users can add products to their shopping cart for
-purchase.
-7. Return and Refund Policy:users can return products within a specified period if they are not satisfied with their purchase.
-8. Order Tracking: Users can usually track their orders and view order
-status, shipping updates, and delivery times.
-9. Order History:Users can view their order history.
+5. Secure Payment Options: Users can get various payment methods, including cash on delivery and online payment methods such as
+bold, no god, and credit/debit cards.
+6. Shopping Cart: Users can add products to their shopping cart for purchase.
+7. Return and Refund Policy: users can return products within a specified period if they are unsatisfied with their purchase.
+8. Order Tracking: Users can usually track their orders and view their status, shipping updates, and delivery times.
+9. Order History: Users can view their order history.
 
 # 1.5 **Risk definition**
 
-  While our web application promises a revolutionary online shopping experience, it’s essential to acknowledge and address potential risks that could arise during the project’s development and implementation. Identifying and mitigating these risks is crucial to ensuring the success and sustainability of the platform. Below, we outline key potential risks and our proposed strategies to manage them effectively:
+  While our web application promises a revolutionary online shopping experience, it's essential to acknowledge and address potential risks that could arise during the project's development and implementation. Identifying and mitigating these risks is crucial to ensuring the success and sustainability of the platform. Below, we outline critical potential risks and our proposed strategies to manage them effectively:
 
 • Technical Challenges:
 – Risk: Complex coding requirements, integration of third-party APIs, and scalability issues might lead to delays or technical glitches.
-– Mitigation: Open and clear communication channels within the development team will facilitate swift issue resolution and collaboration. By employing best practices and utilizing cloud-based
-solutions, we aim to mitigate potential scalability challenges before they arise. Regular code reviews, and continuous testing will
-help identify and resolve technical challenges promptly.
+– Mitigation: Open and transparent communication channels within the development team will facilitate swift issue resolution and collaboration. By employing best practices and utilizing cloud-based
+solutions, we aim to mitigate potential scalability challenges before they arise. Regular code reviews and continuous testing will
+help promptly identify and resolve technical challenges.
 
 • Data Security Breaches:
 – Risk: Hackers targeting user data and payment information could lead to data breaches and loss of customer trust.
 – Mitigation: Employ robust encryption protocols, secure authentication methods, and routine security audits.
 
 • User Experience Shortfalls:
-– Risk: Inadequate user interface design or usability issues might lead to user dissatisfaction and low adoption rates.
-– Mitigation: Conduct extensive user testing and usability studies during the development phase. Continuously gather feedback from beta testers and potential users to refine the user experience and address any shortcomings.
+– Risk: Inadequate user interface design or usability issues might lead to dissatisfaction and low adoption rates.
+– Mitigation: Conduct extensive user testing and usability studies during development. Continuously gather feedback from beta testers and potential users to refine the user experience and address shortcomings.
 
 • Legal and Compliance Hurdles:
 – Risk: Non-compliance with e-commerce regulations and legal requirements might result in legal disputes or fines.
 – Mitigation: Collaborate with legal experts to ensure compliance with relevant laws, including consumer protection, data privacy, and intellectual property regulations. Keep abreast of changing laws and update the platform accordingly.
 
 • Market Competition:
-– Risk: Strong competition from established e-commerce platforms might affect our applications market penetration.
+– Risk: Strong competition from established e-commerce platforms might affect our application's market penetration.
 – Mitigation: Differentiate the app by emphasizing unique features, personalized recommendations, and an exceptional user experience. Continuously monitor competitor offerings and adapt the platform to address emerging trends. 
 
-By acknowledging these potential risks and implementing the outlined mitigation strategies, we aim to proactively manage challenges and ensure the successful development, launch, and ongoing operation of the
-web application. Our commitment to risk assessment and mitigation underscores our dedication to delivering a secure, user-friendly, and innovative online shopping platform that exceeds customer expectations.
+By acknowledging these potential risks and implementing the outlined mitigation strategies, we aim to proactively manage challenges and ensure the web application's successful development, launch, and ongoing operation. Our commitment to risk assessment and mitigation underscores our dedication to delivering a secure, user-friendly, and innovative online shopping platform that exceeds customer expectations.
 
 ## Chapter 2
 # Overall Description
-We are going to create a web-based application that will offer a secure and
-convenient platform for individuals and businesses to conduct online buying
-and selling operations. The website aims to offer users a virtual marketplace
-where they can explore a selection of products, choose which ones to purchase,
-and conveniently conduct secure transactions.
+We will create a web-based application offering a secure and convenient platform for individuals and businesses to conduct online buying
+and selling operations. The website aims to provide users with a virtual marketplace to explore products, choose which ones to purchase,
+and conveniently complete secure transactions.
+
 # 2.1 User Classes and Characteristics
 Shoppers/Customer Users:
 Characteristics:
-• Goals: Browse products, make purchases, track orders, manage account settings.
+• Goals: Browse products, make purchases, track orders, and manage account settings.
 • Experience: Non-technical users looking for a user-friendly interface.
 • Skills: Basic internet usage skills, ability to navigate web interfaces.
-• Needs: Easy product search, intuitive checkout process, order history
+• Needs: Easy product search, intuitive checkout process, and order history
 access.
 Sellers/Merchant Users:
 Characteristics:
 • Goals: Manage product listings, track sales, handle orders, update
 inventory.
 5
-• Experience: Business owners, requiring efficient ways to manage their
+• Experience: Business owners requiring efficient ways to manage their
 online store.
-• Skills: Familiarity with e-commerce operations, basic computer skills.
-• Needs: Simple product management tools, order processing, sales analytics.
+• Skills: Familiarity with e-commerce operations and basic computer skills.
+• Needs: Simple product management tools, order processing, sales, andanalytics.
 Administrators:
 Characteristics:
-• Goals: Maintain the website, manage users, monitor transactions, resolve issues.
-• Experience: Technical users responsible for the platform’s overall
+• Goals: Maintain the website, manage users, monitor transactions, and resolve issues.
+• Experience: Technical users responsible for the platform's overall
 functioning.
 • Skills: Proficiency in system administration, troubleshooting, security
 protocols.
-• Needs: User management, issue resolution tools.
+• Needs: User management issue resolution tools.
 Support:
 Characteristics:
-• Goals: Assist shoppers and sellers with inquiries, address technical
+• Goals: Assist shoppers and sellers with inquiries and address technical
 issues.
-• Experience: Customer service representative with product and system knowledge.
+• Experience: Customer service representative with product and system knowledge.
 • Skills: Effective communication, problem-solving, and use of helpdesk
 tools.
 • Needs: Access to customer data, order details, and troubleshooting
 resources.
 6
 # 2.2 Risk definition
-Users of the online store have certain requirements catered to their functions.
-Customers are looking for an easily accessible platform with a large selection
-of items and comprehensive information so they can make educated judgments. They need smooth order tracking, safe transactions, and an efficient
-checkout procedure. In order to run their businesses, efficiently display their
-items, and interact with customers, sellers want user-friendly solutions. They
-value information on sales performance as well. To guarantee a secure and
-reliable environment, administrators need effective user management, content supervision, and transaction monitoring, in addition to reporting and
-security measures. Together, meeting these user demands improves the whole
-e-commerce experience and promotes fruitful interactions and transactions.
+Users of the online store have specific requirements catered to their functions.
+Customers seek an easily accessible platform with many items and comprehensive information to make educated judgments. They need smooth order tracking, safe transactions, and an efficient checkout procedure. Sellers want user-friendly solutions to run their businesses, efficiently display their
+items, and interact with customers. They value information on sales performance as well. Administrators need effective user management, content supervision, transaction monitoring, reporting, and security measures to guarantee a secure and reliable environment. Meeting these user demands improves the e-commerce experience and promotes fruitful interactions and transactions.
+
 # 2.3 Operating Environment
-1. Operating system:Any kind of OS which supports browsing.
-2. Database:MongoDB.
-3. Platform: express js,next js.
+1. Operating system: Any OS which supports browsing.
+2. Database: MongoDB.
+3. Platform: express js, next js.
+
 # 2.4 Constraints
 1. We have to develop the application in Javascript language.
-2. The developed system must work in the client’s operating environment,
+2. The developed system must work in the client's operating environment,
 which is Windows.
-3. We have to finish the project within 2 months.
+3. We have to finish the project within two months.
 
 # 2.5 Assumptions
 
-• Customer Shopping Behavior Assumption: It is assumed that while price is an influential factor in customer purchasing decisions, it is not the sole determinant. Customers consider a combination of factors, including product quality, brand reputation, customer reviews, and the overall shopping experience, when making purchasing decisions on the platform. While competitive pricing is important, it is understood that customers also value convenience, product selection, and personalized recommendations.
+• Customer Shopping Behavior Assumption: It is assumed that while price is an influential factor in customer purchasing decisions, it is not the sole determinant. When purchasing on the platform, customers consider various factors, including product quality, brand reputation, customer reviews, and the overall shopping experience. While competitive pricing is essential, it is understood that customers also value convenience, product selection, and personalized recommendations.
 
-• Seller Credibility Assumption: It is assumed that the sellers and vendors participating in the platform will meet predefined credibility criteria to ensure the quality and authenticity of products offered. These criteria encompass factors such as product quality, business legitimacy, adherence to ethical standards, and compliance with applicable regulations. Sellers will be subject to a thorough vetting process before being onboarded onto the platform.
+• Seller Credibility Assumption: It is assumed that the sellers and vendors participating in the platform will meet predefined credibility criteria to ensure the quality and authenticity of products offered. These criteria encompass product quality, business legitimacy, adherence to ethical standards, and compliance with applicable regulations. Sellers will be subject to a thorough vetting process before being onboarded onto the platform.
 
-• They Know What They Want Assumption: It is assumed that customers visiting the platform have a clear understanding of their preferences and requirements when shopping. Customers are expected to have a certain level of product knowledge and an idea of the specific features or attributes they are seeking in the products they wish to purchase. They are likely to use search and filtering tools to narrow down their choices efficiently. This assumption is based on the belief that providing customers with robust search and navigation tools will enhance their shopping experience.
+• They Know What They Want Assumption: It is assumed that customers visiting the platform clearly understand their preferences and requirements when shopping. Customers are expected to have a certain level of product knowledge and an idea of the specific features or attributes they seek in the products they wish to purchase. They will likely use search and filtering tools to narrow their choices efficiently. This assumption is based on the belief that providing customers with robust search and navigation tools will enhance their shopping experience.
 
-• They Are Rational Assumption: It is assumed that customers interacting with the platform will make rational and informed decisions based on their individual preferences, needs, and available information. Customers are expected to consider factors such as product features, reviews, pricing, and their own requirements before making purchasing choices.
+• They Are Rational Assumptions: It is assumed that customers interacting with the platform will make rational and informed decisions based on their individual preferences, needs, and available information. Customers are expected to consider product features, reviews, pricing, and requirements before purchasing.
 
-• They Will Find You Assumption: It is assumed that customers will find the platform through a variety of channels, such as search engine optimization (SEO), social media marketing, and word-of-mouth. While there is no guarantee that all customers will find the platform, it is believed that by taking steps to improve visibility and accessibility, the platform can reach a wider audience.
+• They Will Find You Assumption: It is assumed that customers will find the platform through various channels, such as search engine optimization (SEO), social media marketing, and word-of-mouth. While there is no guarantee that all customers will find the platform, it is believed that by improving visibility and accessibility, the platform can reach a wider audience.
 
-• They Will Give You Feedback Assumption: It is assumed that customers using the platform will actively engage in providing feedback about their shopping experiences. Customers are expected to utilize review and rating features to share their opinions on products, sellers, and the overall platform functionality. Feedback is anticipated to be both positive and constructive, offering insights that can guide improvements and enhancements.
+• They Will Give You Feedback Assumption: It is assumed that customers using the platform will actively engage in providing feedback about their shopping experiences. Customers are expected to utilize review and rating features to share their opinions on products, sellers, and the overall platform functionality. Feedback is anticipated to be both positive and constructive, offering insights that can submovements and enhancements.
 
 ## Chapter 3
 # Requirements
 # 3.1 Functional Requirements
 1. Product Category: As a Customer, I want to confirm the product
-category I’m browsing on the website so that I can easily find the products
-I’m interested in purchasing.
+category I'm browsing on the website so that I can easily find the products
+I'm interested in purchasing.
 Confirmation
-• User must log in to his/her account.
+• User must log in to their account.
 • On the homepage, the user should see a list of major product categories,
-such as "Electronics","Books", "Clothing", etc., displayed.
+such as "Electronics," "Books," "Clothing," etc., displayed.
 • Users should have the option to add the product to their cart.
-2. Shopping Cart: As an online shopper, I want to be able to add
-products to my shopping cart on the e-commerce website, so that I can
+2. Shopping Cart: As an online shopper, I want to add
+products to my shopping cart on the e-commerce website to
 review my selections and receive confirmation of my cart contents before
-proceeding to checkout.
+checkout.
 Confirmation
 • User must log into their account and actively browse the website.
 • After adding a product to the cart, a small confirmation message should
@@ -197,90 +176,92 @@ briefly appear near the button, confirming that the item has been added
 to my cart.
 • After being directed to the "Shopping Cart" page, the user will see
 a list of the items they added, including product names, quantities,
-individual prices, and total price for each item.
+individual prices, and total prices for each item.
 • User will see the total cost of all items in the cart.
 9
 • Users should have the option to update the quantity of each item,
 remove items from the cart, or continue shopping.
+
+
 ## 3. Search and Filters: 
 As a frequent online shopper, I want to easily
-find the products I’m interested in and refine my search results according to
-my preferences, so that I can quickly locate the items I want to purchase
+find the products I'm interested in and refine my search results according to
+my preferences so that I can quickly locate the items I want to purchase
 without unnecessary browsing.
 ## Confirmation
-1. User on the online shop’s homepage starts typing in the search bar, he
+1. The user on the online shop's homepage starts typing in the search bar; he
  should see relevant product suggestions that dynamically update as the
- user types. Users can either press "Enter" to view all search results or
- select a specific suggestion from the dropdown.
-2. User has entered a search query and pressed "Enter" or selected a
- suggestion, When the user lands on the search results page, The user
+ user types. Users can press "Enter" to view all search results or
+ select a specific request from the dropdown.
+2. The user has entered a search query and pressed "Enter" or selected a
+ suggestion; when the user lands on the search results page, The user
  should see a list of products that match the search query. The product
  names, images, prices, and brief descriptions should be displayed.
-3. User is on the search results page, When the user scrolls down or navigates to the left sidebar, the user should see a set of filtering options
+3. The user is on the search results page; when the user scrolls down or navigates to the left sidebar, the user should see a set of filtering options
  that allow the user to narrow down the search results. These options
  may include categories, price ranges, and availability.
-4. User clicks on the filtering option and applies the filters by clicking a
- "Apply Filters" button, the search results should instantly update to
-  display only the products that match the selected criteria. And user
-  should be able to clear the filters easily to broaden the search.
-5. User on the search results page with or without filters applied, he looks
-  at the top of the page, the user should see a drop-down menu that
+4. The user clicks on the filtering option and applies the filters by clicking a
+ With the "Apply Filters" button, the search results should instantly update to
+  display only the products that match the selected criteria. The user
+  should be able to clear the filters quickly to broaden the search.
+5. The user on the search results page with or without filters applied looks
+  at the top of the page, the user should see a dropdown menu that
   allows him to sort the results by relevance, price (low to high), price
   (high to low). Upon selecting a sorting option, the search results should
   reorganize accordingly.
-6. User has performed a search and applied filters, When the user wants
-  to start a new search or see unfiltered results, Then there should be a
+6. The user has performed a search and apply filters; when the user wants
+  to start a new search or see unfiltered results, there should be a
   clear option to reset the search bar and remove all applied filters. The
   page should return to the initial state, displaying all available products.
-7. User to interact with the search and filtering features, When the user
-  encounters any issues or errors, Then he should receive clear error messages or prompts that guide him on how to correct the situation.
-8. User has applied filters and navigated to view a specific product, When
+7. The user interacts with the search and filtering features; when the user
+  encounters any issues or errors, he should receive clear error messages or prompts that guide him in correcting the situation.
+8. The user has applied filters and navigated to view a specific product; when
   he returns to the search results page, the previously applied filters
   should still be active, And he should have an option to easily clear
   them if desired.
 ## 4. Payment:
- As an online shopper, I want to have a secure, convenient, and efficient way to pay for my selected products, so that I can
+ As an online shopper, I want to have a secure, convenient, and efficient way to pay for my selected products so that I can
 complete my purchase without any hassles or concerns about my financial
 information.
 ## Confirmation
-1. User must log into their account and have to actively browse the website.
-2. User have added the desired products to my shopping cart, When user
-  click on the "Checkout" button, Then he should be taken to the payment page to initiate the payment process . And he should see a summary of the 
-  items in “my cart”, along with the total order amount.
-3. User was presented with payment options, Then he should see a variety
+1. The user must log into their account and actively browse the website.
+2. The user has added the desired products to his shopping cart; when he
+  clicks on the "Checkout" button, he should be taken to the payment page to initiate the payment process. And he should see a summary of the 
+  items in "my cart" and the total order amount.
+3. The user was presented with payment options, Then he should see a variety
   of payment methods, including online payments and cash on delivery.
-  And the available options should be clearly labeled and accompanied
+  The available options should be clearly labeled and accompanied
   by appropriate logos.
-4. User have selected a payment method,When he click on the corresponding payment option,then he should be prompted to enter the required
+4. The user has selected a payment method; when he clicks on the corresponding payment option,  he should be prompted to enter the required
   payment details.
-5. User have entered payment details correctly When he click on the
-  "Confirm Payment" button,Then he should receive immediate feedback confirming that his payment has been successfully processed.
-6. User has entered incorrect payment details or there is an issue with
-  the payment process,When he attempt to confirm the payment,Then
+5. The user has entered payment details correctly. When he clicks on the
+  "Confirm Payment" button: He should receive immediate feedback confirming his payment has been successfully processed.
+6. The user must enter the correct payment details, or there is an issue with
+  the payment process. When he attempts to confirm the payment, 
   he should receive a clear error message indicating the problem and
-  providing guidance on how to resolve it.And he should have the option
-  to retry the payment or use an alternative payment method.
-7. User has successfully completed the payment process,When he return
-  to the online shop,Then his order should be marked as paid, and he
+  guiding him on how to resolve it. And he should have the option
+  to retry the amount or use an alternative payment method.
+7. The user has completed the payment process; when he returns
+  to the online shop,  his order should be marked as paid, and he
   should receive an email confirmation containing the payment details
   and order summary.
 ## 5. Customer Service:
-I want to be able to quickly access customer care choicesas a user of the
+I want to be able to access customer care quickly choices as a user of the
 online e-commerce platform so I can receive help when I run into problems
 11
 or have inquiries.
 Confirmation
-• I anticipate finding clear and simple methods to contact customer care
-by live chat, email, or phone when I browse to the "Contact Us" area
-if I have concerns or run into problems while buying.
+• I anticipate finding clear and straightforward methods to contact customer care
+by live chat, email, or phone when I browse the "Contact Us" area
+if I have concerns or problems while buying.
 • I expect to be helped promptly and effectively.
-6. My Account Conversation: In order to manage my preferences and
-orders effectively, I as a user desire a smooth account experience.
+6. My Account Conversation: To manage my preferences and
+orders effectively, I, as a user, desire a smooth account experience.
 Confirmation
-• By going to the "My Account" area of the online store’s website, you
+• By going to the "My Account" area of the online store's website, you
 can easily manage your order history and personal data.
-• We’re available to help you track down your order. Please let us know
-the order number, and we’ll swiftly get the data you want.
+• We're available to help you track down your order. Please let us know
+the order number, and we'll swiftly get the data you want.
 
 ### 7. Seller Accounts:
 
@@ -295,21 +276,20 @@ As a seller, I would like an account where I can track my listing and have easy 
 ### 8. Refund & Return 
 
 ## Conversation:
-As a buyer, I would like to see an option to return a product if my standards are not met or if the product isfaulty.
+As a buyer, I would like an option to return a product if my standards still need to be met or the product needs to be fixed.
 
 ## Confirmation:
 
-• I expect to have a seamless feature to refund a product that has issues.
+• I expect a seamless feature to refund a product with issues.
 • I expect to be refunded the amount I paid for the product without much hassle.
 
 # 3.2 Non Functional Requirements
-1. Performance Requirements: As long as the product database is small,
-the system performs excellently. However, once the product catalog is sufficiently large, a new approach—such as hashing for database values—should
+1. Performance Requirements: The system performs excellently as long as the product database is small. However, once the product catalog is sufficiently extensive, a new approach—such as hashing for database values—should
 be employed to evaluate the data from the database.
-2. Safety Requirements: Although very unlikely, payment information as
+2. Safety Requirements: Although doubtful, payment information as
 12
-well as users’ private home addresses can be scraped from the website using
-some tools. Such situations are guarded against by using encryption on passwords, but some information can still be lost if the database is compromised.
+users' private home addresses can be scraped from the website using
+some tools. Such situations are guarded against by encryption on passwords, but some information can still be lost if the database is compromised.
 3. Security Requirements:
 • The system will use a secured database.
 • Normal users can only read information; they cannot edit or modify
@@ -317,21 +297,14 @@ anything except their personal and some other information.
 • The system will have different types of users, and each user will have
 access constraints.
 4. Software Quality Attributes:
-• Multiple admins may create changes to the system; they have the
-right to do so. However, regular members or other users cannot make
+• Multiple admins may create changes to the system; they have the right to do so. However, regular members or other users cannot make
 changes.
-• The quality of the database is maintained in such a way that it is
-user-friendly for all users of the database.
-5. Error Handling: The operating system must handle expected or unexpected errors in ways that prevent loss of information and minimize downtime.
+• The database's quality is maintained so that it is user-friendly for all users.
+5. Error Handling: The operating system must handle expected or unexpected errors in ways that prevent loss of information and minimize downtime.
 13
 # Appendices
 ## Appendix A
 ## Glossary
-1. SRS: A software requirements specification (SRS) is a description of
-a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it
-may include a set of use cases that describe user interactions that the
-software must provide to the user for perfect interaction.
-2. Online Payment Method:Online payment methods refer to the various ways individuals and businesses can make electronic transactions
-to pay for goods and services over the internet. These methods have
-become increasingly popular due to their convenience and efficiency.
-14
+1. SRS: A software requirements specification (SRS) describes a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that illustrate user interactions that the
+software must be provided to the user for perfect interaction.
+2. Online Payment Method: Online payment methods refer to how individuals and businesses can make electronic transactions to pay for goods and services over the Internet. These methods have become increasingly popular due to their convenience and efficiency.
