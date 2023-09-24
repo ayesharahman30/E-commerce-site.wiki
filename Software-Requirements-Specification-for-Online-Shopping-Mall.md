@@ -247,21 +247,19 @@ information.
   and order summary.
 ## 5. Customer Service:
 I want to be able to access customer care quickly choices as a user of the
-online e-commerce platform so I can receive help when I run into problems
-11
-or have inquiries.
-Confirmation
+online e-commerce platform so I can receive help when I run into problems or have inquiries.
+Confirmation:
+
 • I anticipate finding clear and straightforward methods to contact customer care
-by live chat, email, or phone when I browse the "Contact Us" area
-if I have concerns or problems while buying.
+by live chat, email, or phone when I browse the "Contact Us" area if I have concerns or problems while buying.
 • I expect to be helped promptly and effectively.
-6. My Account Conversation: To manage my preferences and
-orders effectively, I, as a user, desire a smooth account experience.
+
+6. My Account Conversation: To manage my preferences and orders effectively, I, as a user, desire a smooth account experience.
+
 Confirmation
 • By going to the "My Account" area of the online store's website, you
 can easily manage your order history and personal data.
-• We're available to help you track down your order. Please let us know
-the order number, and we'll swiftly get the data you want.
+• We're available to help you track down your order. Please let us know the order number, and we'll swiftly get the data you want.
 
 ### 7. Seller Accounts:
 
