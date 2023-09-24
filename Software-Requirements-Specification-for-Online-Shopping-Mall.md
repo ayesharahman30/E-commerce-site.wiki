@@ -254,7 +254,8 @@ Confirmation:
 by live chat, email, or phone when I browse the "Contact Us" area if I have concerns or problems while buying.
 • I expect to be helped promptly and effectively.
 
-6. My Account Conversation: To manage my preferences and orders effectively, I, as a user, desire a smooth account experience.
+### 6. My Account:
+ Conversation: To manage my preferences and orders effectively, I, as a user, desire a smooth account experience.
 
 Confirmation
 • By going to the "My Account" area of the online store's website, you
