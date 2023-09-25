@@ -90,40 +90,38 @@ and selling operations. The website aims to provide users with a virtual marketp
 and conveniently complete secure transactions.
 
 # 2.1 User Classes and Characteristics
-Shoppers/Customer Users:
-Characteristics:
-• Goals: Browse products, make purchases, track orders, and manage account settings.
-• Experience: Non-technical users looking for a user-friendly interface.
-• Skills: Basic internet usage skills, ability to navigate web interfaces.
-• Needs: Easy product search, intuitive checkout process, and order history
+### Shoppers/Customer Users:
+### Characteristics:
+*  Goals: Browse products, make purchases, track orders, and manage account settings.
+* Experience: Non-technical users looking for a user-friendly interface.
+* Skills: Basic internet usage skills, ability to navigate web interfaces.
+* Needs: Easy product search, intuitive checkout process, and order history
 access.
-Sellers/Merchant Users:
-Characteristics:
-• Goals: Manage product listings, track sales, handle orders, update
+### Sellers/Merchant Users:
+### Characteristics:
+* Goals: Manage product listings, track sales, handle orders, update
 inventory.
-5
-• Experience: Business owners requiring efficient ways to manage their
+* Experience: Business owners requiring efficient ways to manage their
 online store.
-• Skills: Familiarity with e-commerce operations and basic computer skills.
-• Needs: Simple product management tools, order processing, sales, andanalytics.
-Administrators:
-Characteristics:
-• Goals: Maintain the website, manage users, monitor transactions, and resolve issues.
-• Experience: Technical users responsible for the platform's overall
+* Skills: Familiarity with e-commerce operations and basic computer skills.
+* Needs: Simple product management tools, order processing, sales, andanalytics.
+### Administrators:
+### Characteristics:
+* Goals: Maintain the website, manage users, monitor transactions, and resolve issues.
+* Experience: Technical users responsible for the platform's overall
 functioning.
-• Skills: Proficiency in system administration, troubleshooting, security
+* Skills: Proficiency in system administration, troubleshooting, security
 protocols.
-• Needs: User management issue resolution tools.
-Support:
-Characteristics:
-• Goals: Assist shoppers and sellers with inquiries and address technical
+* Needs: User management issue resolution tools.
+### Support:
+### Characteristics:
+* Goals: Assist shoppers and sellers with inquiries and address technical
 issues.
-• Experience: Customer service representative with product and system knowledge.
-• Skills: Effective communication, problem-solving, and use of helpdesk
+* Experience: Customer service representative with product and system knowledge.
+* Skills: Effective communication, problem-solving, and use of helpdesk
 tools.
-• Needs: Access to customer data, order details, and troubleshooting
+* Needs: Access to customer data, order details, and troubleshooting
 resources.
-6
 # 2.2 Risk definition
 Users of the online store have specific requirements catered to their functions.
 Customers seek an easily accessible platform with many items and comprehensive information to make educated judgments. They need smooth order tracking, safe transactions, and an efficient checkout procedure. Sellers want user-friendly solutions to run their businesses, efficiently display their
@@ -157,38 +155,41 @@ which is Windows.
 ## Chapter 3
 # Requirements
 # 3.1 Functional Requirements
-1. Product Category: As a Customer, I want to confirm the product
-category I'm browsing on the website so that I can easily find the products
+
+### 1. Product Category:
+
+ As a Customer, I want to confirm the product category I'm browsing on the website so that I can easily find the products
 I'm interested in purchasing.
-Confirmation
-• User must log in to their account.
-• On the homepage, the user should see a list of major product categories,
+
+### Confirmation
+* On the homepage, the user should see a list of major product categories,
 such as "Electronics," "Books," "Clothing," etc., displayed.
-• Users should have the option to add the product to their cart.
-2. Shopping Cart: As an online shopper, I want to add
-products to my shopping cart on the e-commerce website to
-review my selections and receive confirmation of my cart contents before
-checkout.
-Confirmation
-• User must log into their account and actively browse the website.
-• After adding a product to the cart, a small confirmation message should
+* Users should have the option to add the product to their cart.
+
+### 2. Shopping Cart: 
+
+As an online shopper, I want to add products to my shopping cart on the e-commerce website to review my selections and receive confirmation of my cart contents before checkout.
+
+### Confirmation
+
+* User must log into their account and actively browse the website.
+* After adding a product to the cart, a small confirmation message should
 briefly appear near the button, confirming that the item has been added
 to my cart.
-• After being directed to the "Shopping Cart" page, the user will see
+* After being directed to the "Shopping Cart" page, the user will see
 a list of the items they added, including product names, quantities,
 individual prices, and total prices for each item.
-• User will see the total cost of all items in the cart.
-9
-• Users should have the option to update the quantity of each item,
+* User will see the total cost of all items in the cart.
+* Users should have the option to update the quantity of each item,
 remove items from the cart, or continue shopping.
 
 
-## 3. Search and Filters: 
+### 3. Search and Filters: 
 As a frequent online shopper, I want to easily
 find the products I'm interested in and refine my search results according to
 my preferences so that I can quickly locate the items I want to purchase
 without unnecessary browsing.
-## Confirmation
+### Confirmation
 1. The user on the online shop's homepage starts typing in the search bar; he
  should see relevant product suggestions that dynamically update as the
  user types. Users can press "Enter" to view all search results or
@@ -219,11 +220,11 @@ without unnecessary browsing.
   he returns to the search results page, the previously applied filters
   should still be active, And he should have an option to easily clear
   them if desired.
-## 4. Payment:
+### 4. Payment:
  As an online shopper, I want to have a secure, convenient, and efficient way to pay for my selected products so that I can
 complete my purchase without any hassles or concerns about my financial
 information.
-## Confirmation
+### Confirmation
 1. The user must log into their account and actively browse the website.
 2. The user has added the desired products to his shopping cart; when he
   clicks on the "Checkout" button, he should be taken to the payment page to initiate the payment process. And he should see a summary of the 
@@ -245,11 +246,11 @@ information.
   to the online shop,  his order should be marked as paid, and he
   should receive an email confirmation containing the payment details
   and order summary.
-## 5. Customer Service:
+###  5. Customer Service:
 I want to be able to access customer care quickly choices as a user of the
 online e-commerce platform so I can receive help when I run into problems or have inquiries.
 
-Confirmation:
+### Confirmation:
 
 • I anticipate finding clear and straightforward methods to contact customer care
 by live chat, email, or phone when I browse the "Contact Us" area if I have concerns or problems while buying.
@@ -258,28 +259,26 @@ by live chat, email, or phone when I browse the "Contact Us" area if I have conc
 ### 6. My Account:
  Conversation: To manage my preferences and orders effectively, I, as a user, desire a smooth account experience.
 
-Confirmation
+### Confirmation
 
 • By going to the "My Account" area of the online store's website, you can easily manage your order history and personal data.
 
 • We're available to help you track down your order. Please let us know the order number, and we'll swiftly get the data you want.
 
 ### 7. Seller Accounts:
-
-## Conversation: 
+ 
 As a seller, I would like an account where I can track my listing and have easy product posting options.
 
-## Confirmation:
+### Confirmation:
 
 • I expect to see current product quantities.
 • I expect easy listing capabilities on the website.
 
 ### 8. Refund & Return 
 
-## Conversation:
 As a buyer, I would like an option to return a product if my standards still need to be met or the product needs to be fixed.
 
-## Confirmation:
+###  Confirmation:
 
 • I expect a seamless feature to refund a product with issues.
 • I expect to be refunded the amount I paid for the product without much hassle.
