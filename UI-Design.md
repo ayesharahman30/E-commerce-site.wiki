@@ -1,0 +1,5 @@
+![1695660631820](https://github.com/ayesha-30/E-commerce-site/assets/52399506/adb39900-d676-4315-96d3-ef84e420a16d)
+![1695660631832](https://github.com/ayesha-30/E-commerce-site/assets/52399506/ca43a809-6a5f-441d-8bf8-c4807f5bbe61)
+![1695660631844](https://github.com/ayesha-30/E-commerce-site/assets/52399506/1cf70bf8-c540-4d7d-b7c1-66a3ac3c61e8)
+![1695660631857](https://github.com/ayesha-30/E-commerce-site/assets/52399506/9467b63c-bf92-4495-b46c-dd62c9069a65)
+![1695660631870](https://github.com/ayesha-30/E-commerce-site/assets/52399506/2a71fcb4-29b5-4639-860a-17caa5a48542)
