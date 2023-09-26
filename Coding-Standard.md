@@ -24,7 +24,7 @@ Example: ``LoginScreen.css(for components)``, ``global.css(for global styles)``
 
 
  Components Should be folderize (all related files in one folder). Below is the folder structure with naming conventions to be used.
-![CSP](C:\Users\myesh\Downloads)
+![](https://github.com/ayesha-30/E-commerce-site/blob/main/Image_wiki_Hridy/codinSPic.PNG)
 
 ## ARCHITECTURE & CLEAN CODE
 
@@ -64,5 +64,5 @@ For example (``async function authenticate({ user_id, token }) {}``)
 Each kind should be separated by an empty line. This makes imports clean and easy to understand for all the components, 3rd-party libraries, and etc.
 
 14. Use index.js for each folder to export (Avoid repeating names on the imports)
-![CSP1](C:\Users\myesh\Downloads)
-![CSP2](C:\Users\myesh\Downloads)
+![](https://github.com/ayesha-30/E-commerce-site/blob/main/Image_wiki_Hridy/Cs1.webp)
+![](https://github.com/ayesha-30/E-commerce-site/blob/main/Image_wiki_Hridy/CS2.webp)
