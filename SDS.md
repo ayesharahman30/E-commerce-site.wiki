@@ -102,7 +102,8 @@ The customer has the option to perform various actions on the product categories
 ## Use Case: Search and Filter Products
 
 **Actor:** Customer
-**Scenario:**The customer initiates a product search by entering keywords, such as product name or
+
+**Scenario:** The customer initiates a product search by entering keywords, such as product name or
 category, into the search bar.
 * The system displays a list of products that match the search criteria.
 * The customer can further refine the search results by using various filters, such as price range, brand,
@@ -187,10 +188,13 @@ future transactions.
 sees the updated list of payment methods.
 
 ## Use case : Customer service 
+
 **Actor :** customer 
+
 **Scenario :** Customer service scenarios encompass typical and often stressful situations that customer service representatives or account managers come across in their daily work.
  
 This scenario illustrates a typical customer service interaction in an e-commerce website, focusing on the process of returning a product and requesting a refund. It involves various stages, including authentication, return request initiation, approval, return shipping, and refund processing, all of which aim to provide a smooth and satisfactory customer experience.
+
 **Exception :**
 Speed and accuracy are key when it comes to communications, more so when it comes to e-Commerce  customer service. Here some examples are :
 Product quality issues, delay shipment ,billing and payment errors , out of stock items ,lost of missing packages , complex returns ,privacy and data security concern, high value orders ,international orders , technical glitches . 
@@ -213,13 +217,15 @@ In the context of an e-commerce customer service system, some postconditions mig
 
 
 ## Use case : My Account 
+
 **Actor :** Customer 
+
 **Scenario :** customer can manage their order history and personal data and its an online website. And it will help trace the customer for their order and saved their information and number .it will saved our data .
+
 **Exception :** 
 Handling these exceptions effectively is critical for ensuring a positive user experience and the security of user accounts in an e-commerce website's "My Account" feature. It helps users understand and resolve issues they encounter while using the platform. 
 
 Invalid Login Credentials , Account Lockout, Session Timeout ,Duplicate Email or Username , Invalid Input Data ,Payment Failure, Order Confirmation Error, Database Connection Failure ,Server Downtime , Security Breach Attempt these are the exception of my account .
-
 
 
 **Preconditions**
