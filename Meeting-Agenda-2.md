@@ -17,4 +17,5 @@ The next 1 weeks, we are going to work on a used case diagram, Expanded use case
 * Allocate members to complete the use case details.
 * Each Member should do Sequence diagram at least of one feature.
 * Allocate members to create Class diagram
+* Allocate members to create UI design
 
