@@ -16,6 +16,7 @@
 * Complete Use case details.
 * Complete Sequence diagram
 * Complete Class diagram
+* Complete UI Diagram
 
 |           Action             | Allocated team member(s) |        Deadline         |
 |:----------------------------:|:------------------------:|:------------------------:
