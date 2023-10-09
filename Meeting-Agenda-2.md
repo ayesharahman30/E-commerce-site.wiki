@@ -2,7 +2,7 @@
 
  # **Information Updates/Reminders**
 
-The next 1 weeks, we are going to work on a used case diagram, Expanded use case, sequence diagram, class diagram 
+The next 1 weeks, we are going to work on a used case diagram, Expanded use case, sequence diagram, class diagram, UI design 
 
 **Decisions:**
 ================
