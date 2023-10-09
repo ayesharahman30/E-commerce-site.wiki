@@ -20,8 +20,8 @@
 
 |           Action             | Allocated team member(s) |        Deadline         |
 |:----------------------------:|:------------------------:|:------------------------:
-|     Use Case Diagram         |          AR              |         25/08/2023      |
-|     Use case detail          |       MT,AR,NB,SS        |         25/08/2023      | 
-|     Sequence Diagram         |       MT,AR,NB,SS        |         25/08/2023      |
-|       Class Diagram          |         NB,SS            |         25/08/2023      | 
-|       UI Diagram             |        MT,AR,NB,SS       |         25/08/2023      |
+|     Use Case Diagram         |          AR              |         25/09/2023      |
+|     Use case detail          |       MT,AR,NB,SS        |         25/09/2023      | 
+|     Sequence Diagram         |       MT,AR,NB,SS        |         25/09/2023      |
+|       Class Diagram          |         NB,SS            |         25/09/2023      | 
+|       UI Diagram             |        MT,AR,NB,SS       |         25/09/2023      |
