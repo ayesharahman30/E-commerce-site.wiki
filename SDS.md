@@ -270,7 +270,7 @@ When the user chooses to log out, the postcondition would ensure that the user i
 * Seller can mange the quantity they want to sell and products they want to sell. 
 
 
-**Use case: Return and Refund**
+## Use case: Return & Refund
 
 **Actor:** Customer
 **Scenario:** A customer is not happy with the product or there are issues with the product so he or she wants to get a refund. 
