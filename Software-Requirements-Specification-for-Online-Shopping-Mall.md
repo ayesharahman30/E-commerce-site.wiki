@@ -248,7 +248,9 @@ information.
   and order summary.
 ### 5.My Account:
 As a registered user, we want to access and manage my account information so we can update our personal details and preferences.
-###Confirmation: 
+
+### Confirmation: 
+
 1. The user can presented with options to update their personal information, such as name, email, and password.
 2. The user can also customize their notification preferences.
 3. The User can interact with the interface to make desired changes and save it.
@@ -257,7 +259,7 @@ As a registered user, we want to access and manage my account information so we 
 ### 6. Customer Service:
 As a customer seeking assistance, we want to easily access and utilize customer service options so that we can get help with their inquiries, issues, or support requests.
 
-###Confirmation: 
+### Confirmation: 
 1. The User can click on help and support to get refunds for the customer's products.
 2. The User can click on the chat bot icon to chat with customer support agents to solve the issue.
 
