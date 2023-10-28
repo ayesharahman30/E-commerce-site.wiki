@@ -246,24 +246,20 @@ information.
   to the online shop,  his order should be marked as paid, and he
   should receive an email confirmation containing the payment details
   and order summary.
-###  5. Customer Service:
-I want to be able to access customer care quickly choices as a user of the
-online e-commerce platform so I can receive help when I run into problems or have inquiries.
+### 5.My Account:
+As a registered user, we want to access and manage my account information so we can update our personal details and preferences.
+###Confirmation: 
+1. The user can presented with options to update their personal information, such as name, email, and password.
+2. The user can also customize their notification preferences.
+3. The User can interact with the interface to make desired changes and save it.
+4. The user can also have an option to view our order history and payment methods.
 
-### Confirmation:
+### 6. Customer Service:
+As a customer seeking assistance, we want to easily access and utilize customer service options so that we can get help with their inquiries, issues, or support requests.
 
-• I anticipate finding clear and straightforward methods to contact customer care
-by live chat, email, or phone when I browse the "Contact Us" area if I have concerns or problems while buying.
-• I expect to be helped promptly and effectively.
-
-### 6. My Account:
- Conversation: To manage my preferences and orders effectively, I, as a user, desire a smooth account experience.
-
-### Confirmation
-
-• By going to the "My Account" area of the online store's website, you can easily manage your order history and personal data.
-
-• We're available to help you track down your order. Please let us know the order number, and we'll swiftly get the data you want.
+###Confirmation: 
+1. The User can click on help and support to get refunds for the customer's products.
+2. The User can click on the chat bot icon to chat with customer support agents to solve the issue.
 
 ### 7. Seller Accounts:
  
