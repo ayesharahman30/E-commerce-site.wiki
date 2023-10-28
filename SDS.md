@@ -248,26 +248,27 @@ If the user adjusts notification preferences, the postcondition may include conf
 * Logout and Session Management:
 When the user chooses to log out, the postcondition would ensure that the user is logged out securely, and their session is terminated.
 
-## Use case: Seller Accounts
+## Use case: Order
 
-**Actor:** Seller
+**Actor:** Customer
 
-**Scenario:** The seller wants to sell a product or service on the website. 
-
-* To do so he has to create a new account on the website. So, he uses the register option in the login page.
+**Scenario:** The customer wants to check the status, history, refund options, etc of their order
+To do so he goes to home page my accounts and orders. 
 
 **Exceptions:**
 
-* If there is user error during account creation an error message will pop up with the error specified.
-* If there is error connecting to database an error will pop up saying so.
+* If there is user error during account creation account will not be created.
+* If there is error connecting to database it will fail.
 
 **Precondition:**
-* No previous account created with same email & password
-* Has to be a different ID
+* To see orders one must have an account.
+* User must be logged into his/her accounts to see the option of my account/ orders.
+* Order history must be retrieved from the database.
 
 **Postcondition:**
-* After account creation a seller can post products.
-* Seller can mange the quantity they want to sell and products they want to sell. 
+
+* After going into the page a user can then see their orders.
+* Order history must be not be alter-able by user.
 
 
 ## Use case: Return & Refund
