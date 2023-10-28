@@ -17,6 +17,5 @@
 
 ## Refund
 ![image](https://github.com/ayesha-30/E-commerce-site/assets/142610490/38966269-2a08-4e26-9ab2-7c9b17695371)
-## Seller Account
-![image](https://github.com/ayesha-30/E-commerce-site/assets/142610490/f7931ae5-e285-40bb-85b4-b2740317e877)
-
+## Orders page
+![image](https://github.com/ayesha-30/E-commerce-site/assets/142610490/31aa2f4d-91a4-432f-80f1-a519a37391c1)
