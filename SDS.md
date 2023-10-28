@@ -280,8 +280,9 @@ So, they have to first login to the website and go to my orders and request a re
 
 **Exception:**
 
-* If there is an error with the database accessing the user’s order the page will display an error message. 
-* If the payment gateway is receiving an error for payment refund the page will display a message saying it.
+* If there is an error with the database accessing the user’s request it will not be completed.
+ 
+* If the payment gateway is receiving an error for payment refund the refund will not be completed.
 
 **Precondition:**
 
