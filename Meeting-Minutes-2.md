@@ -9,7 +9,7 @@
 # Decisions
 
 * React standard format for coding will be used as Coding standard for the project.(sample format is uploaded in GitHub Wiki)
-* Documentation tool “SimpleMDE” is selected for the project.
+* Documentation tool “JSdoc” is selected for the project.
 
 # Actions
 * Complete Use case diagram.
