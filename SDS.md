@@ -307,8 +307,8 @@ product payment is cleared no due payments.
 ![](https://github.com/ayesha-30/E-commerce-site/blob/main/Image_wiki_Hridy/SakibSd.png)
 
 
-# CLASS DIAGRAM 
-![](https://github.com/ayesha-30/E-commerce-site/blob/main/Image_wiki_Hridy/ClassDiagramP.jpg)
+# CLASS DIAGRAM
+![377221048_302035842685116_1514779675188434192_n](https://github.com/ayesha-rahman30/E-commerce-site/assets/86681056/c5a0d539-dae5-4ca3-8b5f-d2ec16810402)
 
 
  
