@@ -1,4 +1,4 @@
-**Date/Location:** 10-October-2023, Messenger
+**Date/Location:** 10-October-2023, Discord
 
  # **Information Updates/Reminders**
 * The next two weeks, we are going to work on building the web based application
