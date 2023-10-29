@@ -1,7 +1,7 @@
 Prepared by,
 1. Ayesha Rahman - 193 1209 042
 2. Myesha Tabassum - 193 1527 042
-3. Merajun Nesa Bristy - 173 1331
+3. Merajun Nesa Bristy - 173 1331 642
 4. Md. Shadman Sakib - 191 1357 642
 
 North South University
