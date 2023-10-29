@@ -300,7 +300,7 @@ product payment is cleared no due payments.
 ### SHOPPING CART
 ![](https://github.com/ayesha-30/E-commerce-site/blob/main/Image_wiki_Hridy/Add%20Cart%20SequenceD%20(1).png)
 ### Payment Methods
-![](https://github.com/ayesha-30/E-commerce-site/blob/main/Image_wiki_Hridy/AyeshSd.png)
+
 ### Customer Service
 ![](https://github.com/ayesha-30/E-commerce-site/blob/main/Image_wiki_Hridy/MerajunSd.jpg)
 ### Return and Refund
